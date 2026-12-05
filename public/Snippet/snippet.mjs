@@ -11,7 +11,7 @@ app.use((req, res, next) => {
     res.setHeader("Access-Control-Allow-Methods", "POST,GET,OPTIONS");
     res.setHeader(
       "Access-Control-Allow-Headers",
-      "Content-Type, Authorization"
+      "Content-Type, Authorization",
     );
   }
 
@@ -36,5 +36,5 @@ app.use(
     rootValue: gqlResolvers,
     validationRules: IS_ONLINE ? [NoSchemaIntrospectionCustomRule] : [],
     graphiql: IS_OFFLINE,
-  }))
+  })),
 );

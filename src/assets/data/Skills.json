@@ -10,12 +10,46 @@
       ],
       "snippet": "gd",
       "keywords": {
-        "pink": ["func", "if", "await", "return", "extends", "class_name"],
-        "purple": ["var", "const"],
-        "green": ["DCResult", "DCContext", "float", "Vector3"],
-        "orange": ["DCKit", "DCDefinition"],
-        "yellow": ["register", "heal", "arg", "as_float", "ok"],
-        "cyan": ["ctx", "amount", "player"]
+        "red": [
+          "\"player.heal\"",
+          "\"amount\"",
+          "\"Invalid amount. Expected a number.\"",
+          "\"Heal amount must be greater than zero.\"",
+          "\"Player healed by %s HP.\"",
+          "\"Heals the player by the specified amount.\"",
+          "\"Amount of HP to restore.\""
+        ],
+        "pink": [
+          "extends ",
+          "func",
+          "if ",
+          "await ",
+          "return ",
+          "not ",
+          "and ",
+          " is "
+        ],
+        "purple": ["var "],
+        "green": [
+          "Node",
+          "Variant",
+          "DCContext",
+          "DCResult",
+          "float",
+          "int",
+          "void"
+        ],
+        "orange": ["DCKit", "DCDefinition", "Param"],
+        "yellow": [
+          "_ready",
+          "register",
+          "arg",
+          "fail",
+          "ok",
+          "new",
+          "describe"
+        ],
+        "cyan": ["ctx", "heal_amount"]
       }
     },
     {
