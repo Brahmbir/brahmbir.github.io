@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "name": "DCKit",
+      "year": 2026,
+      "githubUrl": "https://github.com/Brahmbir/DCKit",
+      "images": [],
+
+      "content": [
+        "{{DCKit}} is a modular {{developer console}} addon for {{Godot 4}}, written entirely in {{GDScript}}. It gives a project an in-game console covering everything from the {{parser}} that reads what you type, to the {{syntax-highlighted}} input field that shows it, to the {{command pipeline}} that runs it.",
+        "Commands, variables and {{typed constructors}} like {{Vector3(1, 2, 3)}} are registered through a small API, and the console supports {{nested commands}}, {{variable fallbacks}}, command chaining and {{autocomplete}}. The core is an {{async}} lexer, parser and executor with {{call-stack tracing}} and depth limits, so games can run console commands from code with {{DCKit.run()}}.",
+        "Everything is {{modular}}: drop in the commands you need and extend without touching the core. It ships as an {{autoload}} singleton, with a console UI that can be docked over the game or detached into its own window, and a {{Fumadocs}} documentation site and demo project. It is {{MIT licensed}}."
+      ],
+      "technologies": [
+        "{{GDScript}}",
+        "{{Godot 4}}",
+        "Editor Plugin",
+        "{{Lexer}}, {{Parser}}, {{Executor}}",
+        "Next.js",
+        "Fumadocs"
+      ]
+    },
+
+    {
       "name": "ProjectList",
       "year": 2023,
       "githubUrl": "https://github.com/Brahmbir/WAVESET",

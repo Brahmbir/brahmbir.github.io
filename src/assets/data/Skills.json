@@ -1,6 +1,24 @@
 {
   "data": [
     {
+      "name": "Godot",
+      "content": [
+        "Godot is an open source {{game engine}}. {{GDScript}}, its Python-like scripting language, is what I write most of my game code in.",
+        "I have been using {{Godot 4}} for game development and am building an {{open-world RPG}} with no loading screens, plus an {{indie game studio}} around it.",
+        "Beyond games I have built {{editor plugins}} and tooling, like {{DCKit}}, a modular {{developer console}} addon with its own {{lexer}}, {{parser}} and {{async executor}}, plus custom {{UI containers}} and reusable project templates.",
+        "I like to settle the {{design}} and the {{architecture}} first (signals, registries, small composable nodes) before writing the implementation."
+      ],
+      "snippet": "gd",
+      "keywords": {
+        "pink": ["func", "if", "await", "return", "extends", "class_name"],
+        "purple": ["var", "const"],
+        "green": ["DCResult", "DCContext", "float", "Vector3"],
+        "orange": ["DCKit", "DCDefinition"],
+        "yellow": ["register", "heal", "arg", "as_float", "ok"],
+        "cyan": ["ctx", "amount", "player"]
+      }
+    },
+    {
       "name": "Cpp",
       "content": [
         "Cpp is a {{programming language}} mainly used for {{low-level}} development.\nIt is {{fast}}, {{simple}}, and extremely {{powerful}}.",
