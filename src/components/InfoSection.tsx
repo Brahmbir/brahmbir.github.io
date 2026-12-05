@@ -1,4 +1,4 @@
-import { MutableRefObject, ReactNode } from "react";
+import { RefObject, ReactNode } from "react";
 import { ILocState, SectionType } from "../App";
 
 import styles from "./InfoSection.module.css";
@@ -15,7 +15,7 @@ export default function InfoSection({
 }: {
   children: ReactNode;
   location: ILocState;
-  SectRef: MutableRefObject<null | HTMLElement>;
+  SectRef: RefObject<HTMLElement | null>;
 }) {
   let result: ReactNode = <></>;
 

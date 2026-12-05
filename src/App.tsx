@@ -6,7 +6,7 @@ import PROJECTS from "./assets/data/Project.json";
 import SKILLS from "./assets/data/Skills.json";
 
 import { useEffect, useRef, useState } from "react";
-import BgCanvas from "./components/bgCanvas/BgCanvas";
+import Bgcanvas from "./components/bgCanvas/BgCanvas";
 
 export enum SectionType {
   Home,
@@ -154,7 +154,7 @@ function App() {
       <main>
         <Aside current={loc} setdata={SetLocFunction} />
         <InfoSection SectRef={MAIN} key={loc.sectionIndex} location={loc}>
-          <BgCanvas />
+          <Bgcanvas />
         </InfoSection>
       </main>
     </>

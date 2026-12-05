@@ -23,7 +23,7 @@ function PickRandomColor(Color = listOfColors): String {
 export const uid = () =>
   String(Date.now().toString(32) + Math.random().toString(16)).replace(
     /\./g,
-    ""
+    "",
   );
 
 function getHtmlFromString(str: String, spanToAll: boolean = false): ReactNode {
@@ -56,12 +56,12 @@ function getHtmlFromString(str: String, spanToAll: boolean = false): ReactNode {
         let [addtext, address] = code[1].split("🔗");
 
         return (
-          <>
+          <React.Fragment key={`con-${id}-${i}`}>
             <Rspan Link={address} key={`${id}-${i}`} Color={code[0]}>
               {addtext}
             </Rspan>
             {addBreakLine(text)}
-          </>
+          </React.Fragment>
         );
       })}
     </React.Fragment>
