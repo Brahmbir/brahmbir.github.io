@@ -61,7 +61,7 @@ export default function Aside({ setdata, current }: IAsideProps) {
         <button className={styles.menuBtn} onClick={menuToggle}>
           <svg xmlns="http://www.w3.org/2000/svg">
             <text
-              fontSize="180%"
+              fontSize="150%"
               x="50%"
               y="50%"
               alignmentBaseline="middle"
@@ -72,9 +72,9 @@ export default function Aside({ setdata, current }: IAsideProps) {
           </svg>
           <svg xmlns="http://www.w3.org/2000/svg">
             <text
-              fontSize="180%"
+              fontSize="150%"
               x="50%"
-              y="50%"
+              y="55%"
               alignmentBaseline="middle"
               textAnchor="middle"
             >

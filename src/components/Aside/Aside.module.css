@@ -84,15 +84,24 @@
 @media screen and (max-width: 800px) {
   .menu {
     display: flex;
+    padding: 0em 0.5em;
+  }
+  .logo {
+    font-size: large;
+  }
+  .menuBtn {
+    width: 2.5em;
   }
 
   .sideArea {
     --bgcolor: var(--current);
-    padding: calc(3 * var(--gap)) var(--gap);
+    padding: calc(1.2 * var(--gap)) var(--gap);
     box-sizing: border-box;
     inset-block: 0;
     position: absolute;
-    transition: inset-inline 0.1s, outline 0.17s;
+    transition:
+      inset-inline 0.1s,
+      outline 0.17s;
     outline-style: solid;
     outline-color: color-mix(in srgb, var(--background) 80%, transparent);
     border-right: 0.1em solid var(--faded);
